@@ -1,4 +1,4 @@
-Project Statistics v1.2.1
+Project Statistics v1.0
 ==============================
 
 Installation
@@ -10,13 +10,11 @@ Installation
 
 Aufruf
 ------
-Das Plugin ist im Menü "Plugins > geoObserver" und als Symbol in der
-Plugin-Werkzeugleiste verfügbar.
+Das Plugin ist im Menü "Plugins > geoObserver" und als Symbol in der Plugin-Werkzeugleiste verfügbar.
 
 Sprache
 -------
-Die Oberfläche verwendet Deutsch, wenn die Systemsprache mit "de" beginnt.
-Bei allen anderen Systemspracheinstellungen wird Englisch verwendet.
+Die Oberfläche verwendet Deutsch, wenn die Systemsprache mit "de" beginnt. Bei allen anderen Systemspracheinstellungen wird Englisch verwendet.
 
 Hinweise zur Statistik
 ----------------------
@@ -34,27 +32,19 @@ Hinweise zur Statistik
 
 Autor
 -----
-Mike Elstermann (#geoObserver)
+Mike Elstermann (#geoObserver) & KI
 https://geoobserver.de/qgis-plugins/
 
 
 Werkzeugleiste / Toolbar
 ------------------------
-Das Plugin fügt seine Schaltfläche in die QGIS-Werkzeugleiste mit dem
-objectName "geoObserverTools" ein. Existiert diese Werkzeugleiste bereits,
+Das Plugin fügt seine Schaltfläche in die QGIS-Werkzeugleiste  "geoObserverTools" ein. Existiert diese Werkzeugleiste bereits,
 wird sie wiederverwendet. Andernfalls legt das Plugin sie an.
 
-Beim Deaktivieren entfernt das Plugin nur seine eigene Schaltfläche. Eine
-von ihm angelegte Werkzeugleiste wird nur entfernt, wenn sie danach leer ist.
-So können weitere geoObserver-Plugins dieselbe Werkzeugleiste verwenden.
+Beim Deaktivieren entfernt das Plugin nur seine eigene Schaltfläche. Eine von ihm angelegte Werkzeugleiste wird nur entfernt, wenn sie danach leer ist. So können weitere geoObserver-Plugins dieselbe Werkzeugleiste verwenden.
 
 Doppelte Layer
 --------------
-Doppelte Layer werden anhand derselben Kombination aus Provider-Typ und
-vollständiger Datenquellen-URI erkannt. Das erste Vorkommen gilt als Original;
-jedes weitere Vorkommen wird als ein doppelter Layer gezählt. Der Wert wird
-in der Spalte Gesamt sowie – falls zutreffend – in Vektorlayer oder Rasterlayer
-ausgewiesen und auch in den CSV-Export übernommen.
+Doppelte Layer werden anhand derselben Kombination aus Provider-Typ und vollständiger Datenquellen-URI erkannt. Das erste Vorkommen gilt als Original; jedes weitere Vorkommen wird als ein doppelter Layer gezählt. Der Wert wird in der Spalte Gesamt sowie – falls zutreffend – in Vektorlayer oder Rasterlayer ausgewiesen und auch in den CSV-Export übernommen.
 
-Unterschiedliche Layer, die dieselbe Datei oder Datenbankverbindung, aber
-unterschiedliche Tabellen/Unterlayer verwenden, gelten nicht als Duplikate.
+Unterschiedliche Layer, die dieselbe Datei oder Datenbankverbindung, aber unterschiedliche Tabellen/Unterlayer verwenden, gelten nicht als Duplikate.
