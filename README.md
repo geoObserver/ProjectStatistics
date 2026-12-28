@@ -1,4 +1,4 @@
-Project Statistics v1.0
+Project Statistics v1.0.1
 ==============================
 
 Installation
