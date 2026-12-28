@@ -1,0 +1,16 @@
+[general]
+name=Project Statistics
+qgisMinimumVersion=3.22
+qgisMaximumVersion=4.99
+description=Projektstatistik für Layer, Sichtbarkeit, doppelte Layer, Datenquellen und Layergruppen. // Project statistics for layers, visibility, duplicate layers, data sources and layer groups.
+version=1.0.0
+author=Mike Elstermann (#geoObserver)
+email=news@geoobserver.de
+about=Ermittelt Kennzahlen des aktuellen QGIS-Projekts. Unterstützt Deutsch und Englisch anhand der Systemsprache, CSV-Export und die Erkennung doppelter Layer und gemeinsame geoObserverTools-Werkzeugleiste. // Calculates key metrics for the current QGIS project. Supports German and English based on the system language, CSV export, the detection of duplicate layers, and the shared geoObserverTools toolbar.
+category=Plugins
+icon=icon.svg
+homepage=https://geoobserver.de/qgis-plugin-project-statistics/
+tracker=
+repository=
+experimental=False
+deprecated=False
